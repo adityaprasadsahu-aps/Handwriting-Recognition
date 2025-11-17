@@ -1,7 +1,7 @@
 It contains two python files
 break_docs.py helps to break the docs into several image samples saved in `dataset2`
 
-You may also use `CVL_dataset`.
+You may also use `CVL_dataset` instead of `dataset2`.
 Use the images in `CVL_dataset2` (Example given in the folder)
 Structure must be like:
  CVL_dataset2
@@ -21,4 +21,5 @@ The code by default has CVL_TRAIN_PATH="CVL_Dataset2"
 
 Please refer other two documents for more info.
 The team is currently working to deploy the model.
+
 So you may extract it and use directly.
