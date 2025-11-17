@@ -1,0 +1,20 @@
+Team members: Aditya Prasad Sahu(d2-13), Mahesh Dakua(d2-7), K.V. Ramana(d2-10)
+1. Problem Statement
+The fundamental problem is to develop an automated system that can accurately determine if two distinct handwritten documents were written by the same person. This task is challenging when a person's own writing changes over time and also different people can have very similar handwriting. The goal is to create a model that is robust to these variations and can reliably verify a writer's identity for applications in forensics, finance, and history.
+2. Existing Solutions
+Traditionally, writer identification has been the domain of forensic document examiners (FDE). These human experts manually analyze and compare a known set of discriminating elements, such as letter formation, slant, spacing, pressure, and baseline habits. This process is highly nuanced but is also subjective and time-consuming as well.
+In the computational realm, early solutions focused on manual feature extraction combined with classical machine learning. Researchers would define algorithms to measure specific features (e.g., texture features using Local Binary Patterns (LBP) or structural features like the average height of letters). These feature sets would then be fed into classifiers like Support Vector Machines (SVMs) or Random Forests to decide if two samples match. While more objective than human analysis, these methods are limited by the quality and scope of the pre-defined features.
+There is an even better alternative 
+3. Gaps Between Present and Proposed Solution
+The primary gap in existing computational solutions is their reliance on "hand-crafted" features. This dependency means the system's performance is entirely limited by the features a human designer thought were important. This approach may miss subtle, complex patterns in the writing and is often not robust enough to handle the wide variety of handwriting styles and natural variations.
+The proposed solution, based on deep learning, bridges this gap by performing automatic feature learning. Instead of being told what to look for, the model learns the most discriminative features directly from the raw pixel data of the document images. This end-to-end learning approach allows it to capture a much richer and more abstract representation of handwriting style, making it more accurate, scalable, and adaptable than previous methods.
+4. Methods and Algorithms
+The proposed method centers on a Siamese Neural Network architecture. This model consists of two identical CNN sub-networks that share the same weights. Each CNN tower takes one of the two handwriting images as input and processes it to generate a low-dimensional numerical representation, known as an embedding vector, which encapsulates the unique style of the writing. The CNN is highly effective at this as it automatically learns a hierarchy of visual features, from simple edges and curves to complex character formations.
+5. References
+https://en.m.wikipedia.org/wiki/Siamese_neural_network
+https://pyimagesearch.com/2020/11/30/siamese-networks-with-keras-tensorflow-and-deep-learning/
+https://developer.ibm.com/articles/cc-machine-learning-deep-learning-architectures/
+https://github.com/adambielski/siamese-triplet
+https://www.tensorflow.org/api_docs/python/tf/keras/layers
+https://www.tensorflow.org/api_docs/python/tf/keras/Model
+https://tqdm.github.io/https://docs.opencv.org/4.x/

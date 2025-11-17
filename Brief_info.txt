@@ -1,0 +1,14 @@
+This project builds a Siamese neural network to determine if two handwritten samples come from the same person. It acts as a “handwriting recognition”. 
+The system first processes each image through a shared convolutional neural network. 
+This network extracts key stylistic features, such as stroke patterns and letter shapes, into a compact numerical representation called an embedding. 
+It then compares these embeddings by calculating the distance between them and uses a final layer to output a similarity score between 0 and 1. 
+The model was trained using pairs of handwriting images from two specific writers. One set included images from the same person (positive pairs), while another set contained images from different writers (negative pairs), ensuring balanced learning. 
+After preprocessing the images to a uniform size and normalizing pixel values, the network was trained over 20 epochs, learning to distinguish subtle differences in handwriting style. 
+Once trained, the model can predict if any two new samples are likely from the same writer. Scores above 0.6 suggest strong similarity, scores below 0.45 indicate different writers, and values in between suggest uncertainty. 
+This approach provides a powerful and scalable tool for forensic document analysis, authorship verification, or historical handwriting studies without needing to know the actual content of the writing. It focuses only on its unique visual style.
+
+Real-World Applications
+-Document authentication
+-Forensic analysis
+-Authorship verification
+-Historical document analysis
